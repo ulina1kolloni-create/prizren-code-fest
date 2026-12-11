@@ -13,6 +13,7 @@ or a source-data cutover; see `MIGRATION-REPORT.md` for evidence and limits.
 
 ## Requirements
 
+- For a portable Docker setup and private data transfer, see [DOCKER.md](DOCKER.md).
 - Laragon with Apache and MySQL 8.x.
 - PHP 8.2 or newer with `pdo_mysql`, `mbstring`, `curl`, `dom`, and `phar`.
 - Composer 2 for the standalone Symfony Mailer dependency.
